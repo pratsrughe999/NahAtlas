@@ -1,0 +1,153 @@
+{
+  "phase": "5B",
+  "method": "Scenario-based format screening using common 100 m resident catchments and road pilot results where available",
+  "common_access_criteria": {
+    "gap_km": 3.0,
+    "catchment_km": 2.5,
+    "site_min_gap_km": 1.5
+  },
+  "threshold_scenarios": {
+    "inclusive": {
+      "vending_min_residents": 200,
+      "micro_store_min_residents": 1000
+    },
+    "reference": {
+      "vending_min_residents": 300,
+      "micro_store_min_residents": 1500
+    },
+    "restrictive": {
+      "vending_min_residents": 500,
+      "micro_store_min_residents": 2000
+    }
+  },
+  "input_alignment_audit": {
+    "road_sites_with_matching_euclidean_population": 25,
+    "road_active_sites_with_different_euclidean_population": 0,
+    "max_absolute_euclidean_population_difference_active_road_sites": 0
+  },
+  "portfolio_results": {
+    "all_distinct_portfolio_sites": {
+      "locations": 1476,
+      "evidence_levels": {
+        "euclidean_only": 1451,
+        "road_pilot_screened": 25
+      },
+      "reference_format_screen": {
+        "vending_study": 840,
+        "micro_store_study": 632,
+        "below_population_screen": 4
+      },
+      "threshold_stable_sites": 361,
+      "road_unresolved_could_change_format_sites": 5,
+      "by_threshold_scenario": {
+        "inclusive": {
+          "micro_store_study": 1319,
+          "vending_study": 156,
+          "below_population_screen": 1
+        },
+        "reference": {
+          "vending_study": 840,
+          "micro_store_study": 632,
+          "below_population_screen": 4
+        },
+        "restrictive": {
+          "vending_study": 1257,
+          "micro_store_study": 211,
+          "below_population_screen": 8
+        }
+      }
+    },
+    "robust_portfolio": {
+      "locations": 1000,
+      "evidence_levels": {
+        "euclidean_only": 975,
+        "road_pilot_screened": 25
+      },
+      "reference_format_screen": {
+        "vending_study": 560,
+        "micro_store_study": 440
+      },
+      "threshold_stable_sites": 264,
+      "road_unresolved_could_change_format_sites": 5,
+      "by_threshold_scenario": {
+        "inclusive": {
+          "micro_store_study": 895,
+          "vending_study": 105
+        },
+        "reference": {
+          "vending_study": 560,
+          "micro_store_study": 440
+        },
+        "restrictive": {
+          "vending_study": 839,
+          "micro_store_study": 160,
+          "below_population_screen": 1
+        }
+      }
+    },
+    "robust_road_pilot_sites": {
+      "locations": 25,
+      "evidence_levels": {
+        "road_pilot_screened": 25
+      },
+      "reference_format_screen": {
+        "micro_store_study": 20,
+        "vending_study": 5
+      },
+      "threshold_stable_sites": 17,
+      "road_unresolved_could_change_format_sites": 5,
+      "by_threshold_scenario": {
+        "inclusive": {
+          "micro_store_study": 23,
+          "vending_study": 2
+        },
+        "reference": {
+          "micro_store_study": 20,
+          "vending_study": 5
+        },
+        "restrictive": {
+          "micro_store_study": 15,
+          "vending_study": 10
+        }
+      }
+    },
+    "robust_euclidean_only_active_sites": {
+      "locations": 975,
+      "evidence_levels": {
+        "euclidean_only": 975
+      },
+      "reference_format_screen": {
+        "vending_study": 555,
+        "micro_store_study": 420
+      },
+      "threshold_stable_sites": 247,
+      "road_unresolved_could_change_format_sites": 0,
+      "by_threshold_scenario": {
+        "inclusive": {
+          "micro_store_study": 872,
+          "vending_study": 103
+        },
+        "reference": {
+          "vending_study": 555,
+          "micro_store_study": 420
+        },
+        "restrictive": {
+          "vending_study": 829,
+          "micro_store_study": 145,
+          "below_population_screen": 1
+        }
+      }
+    }
+  },
+  "road_pilot_unique_network_screened_population": 51625,
+  "road_pilot_unique_unresolved_population": 21461,
+  "limitations": [
+    "Population thresholds are illustrative hypotheses, not empirically validated format economics.",
+    "Both formats use the same catchment radius for this comparison, not format-specific travel behavior.",
+    "Euclidean-only sites remain unvalidated by road routing.",
+    "Stress case counts all unresolved local residents as eligible only to test label sensitivity; not a probability or a rigorous upper bound.",
+    "Mapped nearby vending and specialist outlets are context, not confirmed substitutes for groceries.",
+    "Candidate catchments overlap. Do not sum per-site populations as unique national residents.",
+    "2022 population and mapped outlets do not establish footfall, capture rate, sales, costs, permits or installation feasibility."
+  ]
+}

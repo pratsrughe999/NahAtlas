@@ -1,0 +1,92 @@
+{
+  "phase": "3B",
+  "method": "Same fixed Euclidean criteria, evaluate existing portfolios at 1 km and 100 m census resolutions; no reranking",
+  "common_criteria": {
+    "gap_km": 3.0,
+    "catchment_km": 2.5,
+    "site_min_gap_km": 1.5
+  },
+  "combined_distinct_sites": 1476,
+  "active_sites": 1476,
+  "coarse_grid": {
+    "national_published_positive_cells": 210556,
+    "national_published_population_sum": 82706456,
+    "positive_cells_near_portfolios": 16513,
+    "population_near_portfolios_before_gap_filter": 2482773,
+    "eligible_cells_near_portfolios": 13330,
+    "eligible_population_near_portfolios": 1986749
+  },
+  "fine_grid": {
+    "national_published_positive_cells": 3088037,
+    "national_published_population_sum": 82570995,
+    "positive_cells_near_portfolios": 179020,
+    "population_near_portfolios_before_gap_filter": 2415463,
+    "eligible_cells_near_portfolios": 144222,
+    "eligible_population_near_portfolios": 1888242
+  },
+  "candidate_rank_correlation_spearman": 0.8510151608611162,
+  "portfolio_comparison": [
+    {
+      "portfolio": "baseline",
+      "site_budget": 100,
+      "active_sites": 100,
+      "population_1km": 269536,
+      "population_100m": 250330,
+      "difference_100m_minus_1km": -19206,
+      "change_percent": -7.125578772408881
+    },
+    {
+      "portfolio": "baseline",
+      "site_budget": 500,
+      "active_sites": 500,
+      "population_1km": 1010500,
+      "population_100m": 945535,
+      "difference_100m_minus_1km": -64965,
+      "change_percent": -6.4289955467590305
+    },
+    {
+      "portfolio": "baseline",
+      "site_budget": 1000,
+      "active_sites": 1000,
+      "population_1km": 1694323,
+      "population_100m": 1579480,
+      "difference_100m_minus_1km": -114843,
+      "change_percent": -6.778105473395569
+    },
+    {
+      "portfolio": "robust",
+      "site_budget": 100,
+      "active_sites": 100,
+      "population_1km": 242288,
+      "population_100m": 242377,
+      "difference_100m_minus_1km": 89,
+      "change_percent": 0.036733144026943144
+    },
+    {
+      "portfolio": "robust",
+      "site_budget": 500,
+      "active_sites": 500,
+      "population_1km": 917342,
+      "population_100m": 896986,
+      "difference_100m_minus_1km": -20356,
+      "change_percent": -2.219019733098452
+    },
+    {
+      "portfolio": "robust",
+      "site_budget": 1000,
+      "active_sites": 1000,
+      "population_1km": 1570920,
+      "population_100m": 1528324,
+      "difference_100m_minus_1km": -42596,
+      "change_percent": -2.711532095841927
+    }
+  ],
+  "limitations": [
+    "Resolution comparison uses the same underlying 2022 census, not independent data.",
+    "Publication perturbation/suppression and spatial allocation can cause counts to differ between grid resolutions.",
+    "Fixed site and access gap criteria applied equally to both portfolios; some selected sites may be ineligible.",
+    "Euclidean distances are not road distances; candidate nodes are settlement centres, not approved parcels.",
+    "Population coverage is not commercial demand or forecast customer counts.",
+    "Cross-border stores and missing/closed stores not yet corrected."
+  ]
+}

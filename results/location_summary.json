@@ -1,0 +1,47 @@
+{
+  "phase": "2B",
+  "method": "Named OSM settlement nodes; greedy maximum coverage of underserved 1 km cell centres",
+  "source": "\u00a9 OpenStreetMap contributors, ODbL 1.0; Zensus 2022",
+  "eligible_cells": 63843,
+  "published_population_in_eligible_cells": 5137558,
+  "mapped_settlement_nodes": 84782,
+  "screened_candidate_anchors": 40161,
+  "selected_anchors": 1000,
+  "unique_provisional_population_covered": 1694323,
+  "assumptions": {
+    "gap_km": 3.0,
+    "catchment_km": 2.5,
+    "site_min_gap_km": 1.5,
+    "anchor_max_distance_km": 1.5,
+    "min_catchment_population": 100,
+    "min_incremental_population": 50
+  },
+  "scenarios": [
+    {
+      "site_budget": 100,
+      "selected_anchors": 100,
+      "provisional_unique_residents_covered": 269536,
+      "percent_of_eligible_grid_population": 5.2464
+    },
+    {
+      "site_budget": 500,
+      "selected_anchors": 500,
+      "provisional_unique_residents_covered": 1010500,
+      "percent_of_eligible_grid_population": 19.6689
+    },
+    {
+      "site_budget": 1000,
+      "selected_anchors": 1000,
+      "provisional_unique_residents_covered": 1694323,
+      "percent_of_eligible_grid_population": 32.9792
+    }
+  ],
+  "limitations": [
+    "Euclidean access, not travel time; foreign stores not yet included.",
+    "Named village/hamlet/town nodes are candidate anchors, not verified storefronts.",
+    "Potential catchment residents are not expected customers or forecast sales.",
+    "Greedy approximation; not proof of a globally optimal solution.",
+    "Unnamed settlements and non-node place features can be missed.",
+    "Store format, site feasibility, road access and data uncertainty require further analysis."
+  ]
+}

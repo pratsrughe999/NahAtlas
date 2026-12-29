@@ -1,0 +1,184 @@
+{
+  "phase": "2A",
+  "coverage": "Germany census grid and nationwide German OSM extracts",
+  "method": "Projected Euclidean distance from 1 km cell centre to nearest mapped POI; EPSG:3035",
+  "census_date": "2022-05-15",
+  "census_source": "Statistische Ämter des Bundes und der Länder, Zensus 2022",
+  "retail_source": "© OpenStreetMap contributors, ODbL 1.0; Geofabrik",
+  "retail_snapshots": [
+    "2026-12-28T21:21:02Z"
+  ],
+  "published_populated_grid_cells": 210556,
+  "published_population_sum": 82706456,
+  "input_retail_records": 138691,
+  "retail_records_after_access_filter": 138651,
+  "store_groups": {
+    "supermarket": {
+      "mapped_access_points": 33958,
+      "population_weighted_mean_km": 1.0079,
+      "population_weighted_median_km": 0.5544,
+      "population_weighted_p90_km": 2.6427,
+      "thresholds": [
+        {
+          "threshold_km": 1,
+          "cells_beyond": 168396,
+          "population_beyond": 22178923,
+          "population_percent_beyond": 26.8164
+        },
+        {
+          "threshold_km": 2,
+          "cells_beyond": 119734,
+          "population_beyond": 11512239,
+          "population_percent_beyond": 13.9194
+        },
+        {
+          "threshold_km": 3,
+          "cells_beyond": 78373,
+          "population_beyond": 6736967,
+          "population_percent_beyond": 8.1456
+        },
+        {
+          "threshold_km": 5,
+          "cells_beyond": 25104,
+          "population_beyond": 1756850,
+          "population_percent_beyond": 2.1242
+        },
+        {
+          "threshold_km": 10,
+          "cells_beyond": 677,
+          "population_beyond": 36130,
+          "population_percent_beyond": 0.0437
+        }
+      ]
+    },
+    "grocery": {
+      "mapped_access_points": 44966,
+      "population_weighted_mean_km": 0.8895,
+      "population_weighted_median_km": 0.5095,
+      "population_weighted_p90_km": 2.2681,
+      "thresholds": [
+        {
+          "threshold_km": 1,
+          "cells_beyond": 161456,
+          "population_beyond": 19780576,
+          "population_percent_beyond": 23.9166
+        },
+        {
+          "threshold_km": 2,
+          "cells_beyond": 107432,
+          "population_beyond": 9689743,
+          "population_percent_beyond": 11.7158
+        },
+        {
+          "threshold_km": 3,
+          "cells_beyond": 63843,
+          "population_beyond": 5137558,
+          "population_percent_beyond": 6.2118
+        },
+        {
+          "threshold_km": 5,
+          "cells_beyond": 15667,
+          "population_beyond": 1016880,
+          "population_percent_beyond": 1.2295
+        },
+        {
+          "threshold_km": 10,
+          "cells_beyond": 215,
+          "population_beyond": 10672,
+          "population_percent_beyond": 0.0129
+        }
+      ]
+    },
+    "specialist": {
+      "mapped_access_points": 69839,
+      "population_weighted_mean_km": 0.7298,
+      "population_weighted_median_km": 0.4545,
+      "population_weighted_p90_km": 1.6449,
+      "thresholds": [
+        {
+          "threshold_km": 1,
+          "cells_beyond": 141988,
+          "population_beyond": 14978912,
+          "population_percent_beyond": 18.1109
+        },
+        {
+          "threshold_km": 2,
+          "cells_beyond": 80218,
+          "population_beyond": 6381616,
+          "population_percent_beyond": 7.716
+        },
+        {
+          "threshold_km": 3,
+          "cells_beyond": 40757,
+          "population_beyond": 2923380,
+          "population_percent_beyond": 3.5346
+        },
+        {
+          "threshold_km": 5,
+          "cells_beyond": 9099,
+          "population_beyond": 533582,
+          "population_percent_beyond": 0.6452
+        },
+        {
+          "threshold_km": 10,
+          "cells_beyond": 179,
+          "population_beyond": 8828,
+          "population_percent_beyond": 0.0107
+        }
+      ]
+    },
+    "vending": {
+      "mapped_access_points": 9515,
+      "population_weighted_mean_km": 2.8862,
+      "population_weighted_median_km": 1.8264,
+      "population_weighted_p90_km": 6.4594,
+      "thresholds": [
+        {
+          "threshold_km": 1,
+          "cells_beyond": 192164,
+          "population_beyond": 58904106,
+          "population_percent_beyond": 71.2207
+        },
+        {
+          "threshold_km": 2,
+          "cells_beyond": 161699,
+          "population_beyond": 38491533,
+          "population_percent_beyond": 46.5399
+        },
+        {
+          "threshold_km": 3,
+          "cells_beyond": 130770,
+          "population_beyond": 26184390,
+          "population_percent_beyond": 31.6594
+        },
+        {
+          "threshold_km": 5,
+          "cells_beyond": 81190,
+          "population_beyond": 13157889,
+          "population_percent_beyond": 15.9091
+        },
+        {
+          "threshold_km": 10,
+          "cells_beyond": 23639,
+          "population_beyond": 3138866,
+          "population_percent_beyond": 3.7952
+        }
+      ]
+    }
+  },
+  "screening_rule": {
+    "min_population": 100,
+    "min_grocery_distance_km": 3.0,
+    "candidate_cells": 14774,
+    "published_population_in_candidate_cells": 3742719,
+    "ranking_proxy": "population × nearest grocery distance; illustrative, not calibrated"
+  },
+  "limitations": [
+    "No road routing, opening-hours verification or demand labels.",
+    "Cross-border retailers outside Germany not yet included; near-border access gaps can be overstated.",
+    "Crowdsourced POIs may be incomplete, duplicated, closed, or misclassified.",
+    "Census reference date and retail snapshot differ; published population is not a current headcount.",
+    "Cell centres approximate residence locations. Screening cells are not verified installation sites.",
+    "Specialist outlets, general stores/kiosks and vending machines are not assumed to offer complete grocery baskets."
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "phase": "3A",
+  "method": "Equal-weight scenario sensitivity analysis and greedy mean-coverage portfolio optimization over union of selected scenario sites",
+  "scenario_count": 7,
+  "scenario_assumptions": [
+    {
+      "name": "baseline",
+      "gap_km": 3.0,
+      "catchment_km": 2.5,
+      "site_min_gap_km": 1.5,
+      "anchor_max_distance_km": 1.5,
+      "min_catchment_population": 100,
+      "min_incremental_population": 50
+    },
+    {
+      "name": "short_catchment",
+      "gap_km": 3.0,
+      "catchment_km": 1.5,
+      "site_min_gap_km": 1.5,
+      "anchor_max_distance_km": 1.5,
+      "min_catchment_population": 100,
+      "min_incremental_population": 50
+    },
+    {
+      "name": "medium_catchment",
+      "gap_km": 3.0,
+      "catchment_km": 2.0,
+      "site_min_gap_km": 1.5,
+      "anchor_max_distance_km": 1.5,
+      "min_catchment_population": 100,
+      "min_incremental_population": 50
+    },
+    {
+      "name": "broader_eligibility",
+      "gap_km": 2.5,
+      "catchment_km": 2.0,
+      "site_min_gap_km": 1.25,
+      "anchor_max_distance_km": 1.5,
+      "min_catchment_population": 100,
+      "min_incremental_population": 50
+    },
+    {
+      "name": "strict_access_gap",
+      "gap_km": 4.0,
+      "catchment_km": 2.5,
+      "site_min_gap_km": 2.0,
+      "anchor_max_distance_km": 1.5,
+      "min_catchment_population": 100,
+      "min_incremental_population": 50
+    },
+    {
+      "name": "large_gap_large_catchment",
+      "gap_km": 4.0,
+      "catchment_km": 3.0,
+      "site_min_gap_km": 2.0,
+      "anchor_max_distance_km": 1.5,
+      "min_catchment_population": 100,
+      "min_incremental_population": 50
+    },
+    {
+      "name": "strict_competition",
+      "gap_km": 3.0,
+      "catchment_km": 2.5,
+      "site_min_gap_km": 2.25,
+      "anchor_max_distance_km": 1.5,
+      "min_catchment_population": 100,
+      "min_incremental_population": 50
+    }
+  ],
+  "baseline_ranking_reproduced": true,
+  "union_selected_candidate_pool": 3507,
+  "robust_selected_sites": 1000,
+  "sites_selected_in_all_scenarios": 40,
+  "sites_selected_in_majority_of_scenarios": 504,
+  "baseline_robust_overlap": 524,
+  "portfolio_comparison": [
+    {
+      "site_budget": 100,
+      "baseline_mean_coverage_percent": 4.2640089602557465,
+      "robust_mean_coverage_percent": 4.977393843189455,
+      "baseline_worst_scenario_percent": 2.535134396536253,
+      "robust_worst_scenario_percent": 2.7055071689701604,
+      "mean_improvement_pp": 0.7133848829337083
+    },
+    {
+      "site_budget": 500,
+      "baseline_mean_coverage_percent": 16.374969834948228,
+      "robust_mean_coverage_percent": 18.194832339907347,
+      "baseline_worst_scenario_percent": 9.596874624091836,
+      "robust_worst_scenario_percent": 10.448154551247889,
+      "mean_improvement_pp": 1.8198625049591135
+    },
+    {
+      "site_budget": 1000,
+      "baseline_mean_coverage_percent": 27.52839028003584,
+      "robust_mean_coverage_percent": 30.196529631302074,
+      "baseline_worst_scenario_percent": 16.0939107646084,
+      "robust_worst_scenario_percent": 18.257409454063584,
+      "mean_improvement_pp": 2.668139351266237
+    }
+  ],
+  "limitations": [
+    "Scenario frequencies are sensitivity measures, not probability estimates or calibrated Bayesian uncertainty.",
+    "Equal scenario weights are chosen for transparency; no empirical likelihood justifies them.",
+    "Coverage normalized by each scenario's eligible population; scenarios have different denominators.",
+    "Robust greedy optimization is restricted to a union of scenario-selected sites and is not a global optimum.",
+    "No road-network validation, missing-store correction, cross-border competition or sales forecasts.",
+    "Settlements are provisional candidate centres, not approved installation sites."
+  ]
+}

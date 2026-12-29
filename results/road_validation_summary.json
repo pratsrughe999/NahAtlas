@@ -1,0 +1,52 @@
+{
+  "phase": "5A",
+  "method": "Pilot directed motor-vehicle road-network distance, 100 m census cells, nearest permitted mapped road vertex snapping",
+  "sites_evaluated": 25,
+  "source_extracts": [
+    "baden-wuerttemberg",
+    "bayern",
+    "bremen",
+    "hamburg",
+    "hessen",
+    "mecklenburg-vorpommern",
+    "niedersachsen",
+    "nordrhein-westfalen",
+    "rheinland-pfalz",
+    "saarland",
+    "sachsen-anhalt",
+    "schleswig-holstein",
+    "thueringen"
+  ],
+  "graph_vertices": 3300025,
+  "graph_directed_edges": 6534829,
+  "gap_km": 3.0,
+  "catchment_km": 2.5,
+  "max_snap_m": 250.0,
+  "max_existing_route_km": 10.0,
+  "graph_window_radius_km": 15.0,
+  "census_read": {
+    "national_published_positive_cells": 3088037,
+    "national_published_population_sum": 82570995,
+    "positive_cells_near_portfolios": 4601,
+    "population_near_portfolios_before_gap_filter": 79372,
+    "eligible_cells_near_portfolios": 4601,
+    "eligible_population_near_portfolios": 79372
+  },
+  "unique_network_screened_eligible_population": 51625,
+  "unique_unknown_local_population_not_already_counted": 21461,
+  "local_census_cells": 4601,
+  "local_census_population_within_euclidean_candidate_radii": 79372,
+  "local_census_population_unsnapped": 81,
+  "anchors_snapped": 25,
+  "grocery_pois_snapped_in_graph_windows": 3976,
+  "limitations": [
+    "Approximate network distances, not travel times or navigation instructions.",
+    "No turn restrictions, node barriers, conditional access or traffic; OSM tags may be missing.",
+    "Nearest-vertex snapping may choose an incorrect or inaccessible road or cross barriers.",
+    "Routes to foreign stores are not included; road graph is truncated to local windows.",
+    "Unsnapped or unresolved routes are unknown; not proof of an access gap.",
+    "Potential resident counts are not demand, users, revenue, or verified installation sites.",
+    "Pilot evaluates existing robust ranking; it does not optimize a road-network portfolio.",
+    "100 m census is from 2022; mapped grocery availability is unverified."
+  ]
+}

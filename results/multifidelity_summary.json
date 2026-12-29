@@ -1,0 +1,199 @@
+{
+  "phase": "4A",
+  "target": "published 100 m gross eligible catchment population",
+  "low_fidelity": "published 1 km gross eligible catchment population",
+  "locations": 1476,
+  "spatial_folds": [
+    {
+      "fold": 1,
+      "test_sites": 295,
+      "buffered_training_pool": 1157,
+      "minimum_train_test_separation_km": 10.022046477302858
+    },
+    {
+      "fold": 2,
+      "test_sites": 294,
+      "buffered_training_pool": 1164,
+      "minimum_train_test_separation_km": 10.737736946993607
+    },
+    {
+      "fold": 3,
+      "test_sites": 297,
+      "buffered_training_pool": 1164,
+      "minimum_train_test_separation_km": 10.022046477302858
+    },
+    {
+      "fold": 4,
+      "test_sites": 296,
+      "buffered_training_pool": 1165,
+      "minimum_train_test_separation_km": 10.08895780120065
+    },
+    {
+      "fold": 5,
+      "test_sites": 294,
+      "buffered_training_pool": 1156,
+      "minimum_train_test_separation_km": 10.054537592885357
+    }
+  ],
+  "block_km": 100.0,
+  "buffer_km": 10.0,
+  "high_fidelity_training_budgets": [
+    50,
+    100,
+    250
+  ],
+  "repeats": 2,
+  "seed": 42,
+  "learned_gp_fits": 60,
+  "optimizer_success_count": 59,
+  "models": {
+    "coarse_direct": "direct 1 km count, no predictive interval",
+    "single_fidelity_gp": "GP learned from 100 m labels using location and distance covariates",
+    "multi_fidelity_gp": "log-autoregressive GP: coarse log-count prior mean plus Gaussian intercept, coarse slope adjustment and spatial discrepancy"
+  },
+  "metrics": [
+    {
+      "training_budget": 50,
+      "model": "coarse_direct",
+      "observations": 2952,
+      "mae": 166.9275067751,
+      "rmse": 253.7767581043,
+      "mean_signed_error": 76.9708672087,
+      "empirical_coverage_50": null,
+      "mean_interval_width_50": null,
+      "empirical_coverage_80": null,
+      "mean_interval_width_80": null,
+      "empirical_coverage_95": null,
+      "mean_interval_width_95": null,
+      "mean_nlpd_log_scale": null
+    },
+    {
+      "training_budget": 50,
+      "model": "multi_fidelity_gp",
+      "observations": 2952,
+      "mae": 186.485409082,
+      "rmse": 268.5369934765,
+      "mean_signed_error": -5.0530232044,
+      "empirical_coverage_50": 0.5999322493,
+      "mean_interval_width_50": 346.4060584149,
+      "empirical_coverage_80": 0.8228319783,
+      "mean_interval_width_80": 663.4030689067,
+      "empirical_coverage_95": 0.9163279133,
+      "mean_interval_width_95": 1029.53291281,
+      "mean_nlpd_log_scale": 0.0216677823
+    },
+    {
+      "training_budget": 50,
+      "model": "single_fidelity_gp",
+      "observations": 2952,
+      "mae": 378.8017571802,
+      "rmse": 496.9213281335,
+      "mean_signed_error": -21.8711212892,
+      "empirical_coverage_50": 0.5138888889,
+      "mean_interval_width_50": 661.7693761344,
+      "empirical_coverage_80": 0.8089430894,
+      "mean_interval_width_80": 1286.476337086,
+      "empirical_coverage_95": 0.9386856369,
+      "mean_interval_width_95": 2051.7124671487,
+      "mean_nlpd_log_scale": 0.3576162289
+    },
+    {
+      "training_budget": 100,
+      "model": "coarse_direct",
+      "observations": 2952,
+      "mae": 166.9275067751,
+      "rmse": 253.7767581043,
+      "mean_signed_error": 76.9708672087,
+      "empirical_coverage_50": null,
+      "mean_interval_width_50": null,
+      "empirical_coverage_80": null,
+      "mean_interval_width_80": null,
+      "empirical_coverage_95": null,
+      "mean_interval_width_95": null,
+      "mean_nlpd_log_scale": null
+    },
+    {
+      "training_budget": 100,
+      "model": "multi_fidelity_gp",
+      "observations": 2952,
+      "mae": 180.1444841578,
+      "rmse": 260.5325988089,
+      "mean_signed_error": -17.3354972826,
+      "empirical_coverage_50": 0.6700542005,
+      "mean_interval_width_50": 387.3326024984,
+      "empirical_coverage_80": 0.8665311653,
+      "mean_interval_width_80": 742.1801910301,
+      "empirical_coverage_95": 0.9373306233,
+      "mean_interval_width_95": 1152.885378926,
+      "mean_nlpd_log_scale": -0.1140227266
+    },
+    {
+      "training_budget": 100,
+      "model": "single_fidelity_gp",
+      "observations": 2952,
+      "mae": 370.3442774077,
+      "rmse": 491.5940306006,
+      "mean_signed_error": -46.6992093626,
+      "empirical_coverage_50": 0.5386178862,
+      "mean_interval_width_50": 663.6425058081,
+      "empirical_coverage_80": 0.8329945799,
+      "mean_interval_width_80": 1289.4435032864,
+      "empirical_coverage_95": 0.9525745257,
+      "mean_interval_width_95": 2054.3737176841,
+      "mean_nlpd_log_scale": 0.3110935909
+    },
+    {
+      "training_budget": 250,
+      "model": "coarse_direct",
+      "observations": 2952,
+      "mae": 166.9275067751,
+      "rmse": 253.7767581043,
+      "mean_signed_error": 76.9708672087,
+      "empirical_coverage_50": null,
+      "mean_interval_width_50": null,
+      "empirical_coverage_80": null,
+      "mean_interval_width_80": null,
+      "empirical_coverage_95": null,
+      "mean_interval_width_95": null,
+      "mean_nlpd_log_scale": null
+    },
+    {
+      "training_budget": 250,
+      "model": "multi_fidelity_gp",
+      "observations": 2952,
+      "mae": 169.3549291924,
+      "rmse": 248.0693418811,
+      "mean_signed_error": -21.8481767147,
+      "empirical_coverage_50": 0.6829268293,
+      "mean_interval_width_50": 370.0375061948,
+      "empirical_coverage_80": 0.8736449864,
+      "mean_interval_width_80": 708.1812917015,
+      "empirical_coverage_95": 0.9430894309,
+      "mean_interval_width_95": 1097.6093436038,
+      "mean_nlpd_log_scale": -0.1778000123
+    },
+    {
+      "training_budget": 250,
+      "model": "single_fidelity_gp",
+      "observations": 2952,
+      "mae": 358.6546320855,
+      "rmse": 485.0817350232,
+      "mean_signed_error": -78.7830271112,
+      "empirical_coverage_50": 0.5403116531,
+      "mean_interval_width_50": 613.5711692674,
+      "empirical_coverage_80": 0.8231707317,
+      "mean_interval_width_80": 1189.1406710107,
+      "empirical_coverage_95": 0.9505420054,
+      "mean_interval_width_95": 1885.8862299648,
+      "mean_nlpd_log_scale": 0.2822897003
+    }
+  ],
+  "limitations": [
+    "Fidelities are derived from the same census and OSM-based Euclidean model, not independent observations of commercial demand.",
+    "Candidate sites were preselected by earlier pipelines; conclusions apply to this candidate pool, not all Germany.",
+    "Spatial block folds and a geographic buffer reduce leakage but do not guarantee statistical independence.",
+    "Intervals are conditional on fitted GP kernel parameters (empirical Bayes), not fully Bayesian hyperparameter posteriors.",
+    "No calibration factors are fitted on test data; empirical coverage is evaluated out of fold.",
+    "No road-network or purchasing-behaviour validation yet."
+  ]
+}

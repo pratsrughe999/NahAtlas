@@ -1,0 +1,491 @@
+{
+  "phase": "6",
+  "portfolio": "robust",
+  "method": "Cartesian grid of 3 demand x 3 cost scenarios per site and format; annualized setup costs with zero residual value",
+  "assumption_status": "Illustrative experimental assumptions; replace with supplier quotes and measured demand before any commercial use.",
+  "scenario_count_per_format": 9,
+  "results": {
+    "all_selected_sites": {
+      "locations": 1000,
+      "locations_with_population_evidence": 1000,
+      "reference_format_comparison": {
+        "both_formats_cover": 625,
+        "vending_only_covers": 267,
+        "neither_format_covers": 108
+      },
+      "formats": {
+        "vending": {
+          "sites_covering_costs_in_all_9_cases": 0,
+          "sites_covering_costs_in_no_cases": 0,
+          "sites_covering_costs_in_reference_case": 892,
+          "reference_break_even_net_sales_eur": 50477.98385026145,
+          "reference_break_even_transactions_per_operating_day": 19.756549452157124,
+          "reference_unresolved_stress_changes_cost_coverage_sites": 2,
+          "scenario_combinations": [
+            {
+              "demand": "low",
+              "cost": "lean",
+              "sites_evaluated": 1000,
+              "sites_covering_modeled_costs": 6,
+              "percent_covering_modeled_costs": 0.6
+            },
+            {
+              "demand": "low",
+              "cost": "reference",
+              "sites_evaluated": 1000,
+              "sites_covering_modeled_costs": 0,
+              "percent_covering_modeled_costs": 0.0
+            },
+            {
+              "demand": "low",
+              "cost": "high",
+              "sites_evaluated": 1000,
+              "sites_covering_modeled_costs": 0,
+              "percent_covering_modeled_costs": 0.0
+            },
+            {
+              "demand": "reference",
+              "cost": "lean",
+              "sites_evaluated": 1000,
+              "sites_covering_modeled_costs": 999,
+              "percent_covering_modeled_costs": 99.9
+            },
+            {
+              "demand": "reference",
+              "cost": "reference",
+              "sites_evaluated": 1000,
+              "sites_covering_modeled_costs": 892,
+              "percent_covering_modeled_costs": 89.2
+            },
+            {
+              "demand": "reference",
+              "cost": "high",
+              "sites_evaluated": 1000,
+              "sites_covering_modeled_costs": 99,
+              "percent_covering_modeled_costs": 9.9
+            },
+            {
+              "demand": "high",
+              "cost": "lean",
+              "sites_evaluated": 1000,
+              "sites_covering_modeled_costs": 1000,
+              "percent_covering_modeled_costs": 100.0
+            },
+            {
+              "demand": "high",
+              "cost": "reference",
+              "sites_evaluated": 1000,
+              "sites_covering_modeled_costs": 1000,
+              "percent_covering_modeled_costs": 100.0
+            },
+            {
+              "demand": "high",
+              "cost": "high",
+              "sites_evaluated": 1000,
+              "sites_covering_modeled_costs": 997,
+              "percent_covering_modeled_costs": 99.7
+            }
+          ]
+        },
+        "micro_store": {
+          "sites_covering_costs_in_all_9_cases": 0,
+          "sites_covering_costs_in_no_cases": 0,
+          "sites_covering_costs_in_reference_case": 625,
+          "reference_break_even_net_sales_eur": 222215.13464062146,
+          "reference_break_even_transactions_per_operating_day": 33.82269933647206,
+          "reference_unresolved_stress_changes_cost_coverage_sites": 2,
+          "scenario_combinations": [
+            {
+              "demand": "low",
+              "cost": "lean",
+              "sites_evaluated": 1000,
+              "sites_covering_modeled_costs": 0,
+              "percent_covering_modeled_costs": 0.0
+            },
+            {
+              "demand": "low",
+              "cost": "reference",
+              "sites_evaluated": 1000,
+              "sites_covering_modeled_costs": 0,
+              "percent_covering_modeled_costs": 0.0
+            },
+            {
+              "demand": "low",
+              "cost": "high",
+              "sites_evaluated": 1000,
+              "sites_covering_modeled_costs": 0,
+              "percent_covering_modeled_costs": 0.0
+            },
+            {
+              "demand": "reference",
+              "cost": "lean",
+              "sites_evaluated": 1000,
+              "sites_covering_modeled_costs": 999,
+              "percent_covering_modeled_costs": 99.9
+            },
+            {
+              "demand": "reference",
+              "cost": "reference",
+              "sites_evaluated": 1000,
+              "sites_covering_modeled_costs": 625,
+              "percent_covering_modeled_costs": 62.5
+            },
+            {
+              "demand": "reference",
+              "cost": "high",
+              "sites_evaluated": 1000,
+              "sites_covering_modeled_costs": 21,
+              "percent_covering_modeled_costs": 2.1
+            },
+            {
+              "demand": "high",
+              "cost": "lean",
+              "sites_evaluated": 1000,
+              "sites_covering_modeled_costs": 1000,
+              "percent_covering_modeled_costs": 100.0
+            },
+            {
+              "demand": "high",
+              "cost": "reference",
+              "sites_evaluated": 1000,
+              "sites_covering_modeled_costs": 1000,
+              "percent_covering_modeled_costs": 100.0
+            },
+            {
+              "demand": "high",
+              "cost": "high",
+              "sites_evaluated": 1000,
+              "sites_covering_modeled_costs": 995,
+              "percent_covering_modeled_costs": 99.5
+            }
+          ]
+        }
+      }
+    },
+    "road_pilot_screened": {
+      "locations": 25,
+      "locations_with_population_evidence": 25,
+      "reference_format_comparison": {
+        "both_formats_cover": 23,
+        "neither_format_covers": 2
+      },
+      "formats": {
+        "vending": {
+          "sites_covering_costs_in_all_9_cases": 0,
+          "sites_covering_costs_in_no_cases": 0,
+          "sites_covering_costs_in_reference_case": 23,
+          "reference_break_even_net_sales_eur": 50477.98385026145,
+          "reference_break_even_transactions_per_operating_day": 19.756549452157124,
+          "reference_unresolved_stress_changes_cost_coverage_sites": 2,
+          "scenario_combinations": [
+            {
+              "demand": "low",
+              "cost": "lean",
+              "sites_evaluated": 25,
+              "sites_covering_modeled_costs": 2,
+              "percent_covering_modeled_costs": 8.0
+            },
+            {
+              "demand": "low",
+              "cost": "reference",
+              "sites_evaluated": 25,
+              "sites_covering_modeled_costs": 0,
+              "percent_covering_modeled_costs": 0.0
+            },
+            {
+              "demand": "low",
+              "cost": "high",
+              "sites_evaluated": 25,
+              "sites_covering_modeled_costs": 0,
+              "percent_covering_modeled_costs": 0.0
+            },
+            {
+              "demand": "reference",
+              "cost": "lean",
+              "sites_evaluated": 25,
+              "sites_covering_modeled_costs": 25,
+              "percent_covering_modeled_costs": 100.0
+            },
+            {
+              "demand": "reference",
+              "cost": "reference",
+              "sites_evaluated": 25,
+              "sites_covering_modeled_costs": 23,
+              "percent_covering_modeled_costs": 92.0
+            },
+            {
+              "demand": "reference",
+              "cost": "high",
+              "sites_evaluated": 25,
+              "sites_covering_modeled_costs": 11,
+              "percent_covering_modeled_costs": 44.0
+            },
+            {
+              "demand": "high",
+              "cost": "lean",
+              "sites_evaluated": 25,
+              "sites_covering_modeled_costs": 25,
+              "percent_covering_modeled_costs": 100.0
+            },
+            {
+              "demand": "high",
+              "cost": "reference",
+              "sites_evaluated": 25,
+              "sites_covering_modeled_costs": 25,
+              "percent_covering_modeled_costs": 100.0
+            },
+            {
+              "demand": "high",
+              "cost": "high",
+              "sites_evaluated": 25,
+              "sites_covering_modeled_costs": 24,
+              "percent_covering_modeled_costs": 96.0
+            }
+          ]
+        },
+        "micro_store": {
+          "sites_covering_costs_in_all_9_cases": 0,
+          "sites_covering_costs_in_no_cases": 0,
+          "sites_covering_costs_in_reference_case": 23,
+          "reference_break_even_net_sales_eur": 222215.13464062146,
+          "reference_break_even_transactions_per_operating_day": 33.82269933647206,
+          "reference_unresolved_stress_changes_cost_coverage_sites": 2,
+          "scenario_combinations": [
+            {
+              "demand": "low",
+              "cost": "lean",
+              "sites_evaluated": 25,
+              "sites_covering_modeled_costs": 0,
+              "percent_covering_modeled_costs": 0.0
+            },
+            {
+              "demand": "low",
+              "cost": "reference",
+              "sites_evaluated": 25,
+              "sites_covering_modeled_costs": 0,
+              "percent_covering_modeled_costs": 0.0
+            },
+            {
+              "demand": "low",
+              "cost": "high",
+              "sites_evaluated": 25,
+              "sites_covering_modeled_costs": 0,
+              "percent_covering_modeled_costs": 0.0
+            },
+            {
+              "demand": "reference",
+              "cost": "lean",
+              "sites_evaluated": 25,
+              "sites_covering_modeled_costs": 25,
+              "percent_covering_modeled_costs": 100.0
+            },
+            {
+              "demand": "reference",
+              "cost": "reference",
+              "sites_evaluated": 25,
+              "sites_covering_modeled_costs": 23,
+              "percent_covering_modeled_costs": 92.0
+            },
+            {
+              "demand": "reference",
+              "cost": "high",
+              "sites_evaluated": 25,
+              "sites_covering_modeled_costs": 6,
+              "percent_covering_modeled_costs": 24.0
+            },
+            {
+              "demand": "high",
+              "cost": "lean",
+              "sites_evaluated": 25,
+              "sites_covering_modeled_costs": 25,
+              "percent_covering_modeled_costs": 100.0
+            },
+            {
+              "demand": "high",
+              "cost": "reference",
+              "sites_evaluated": 25,
+              "sites_covering_modeled_costs": 25,
+              "percent_covering_modeled_costs": 100.0
+            },
+            {
+              "demand": "high",
+              "cost": "high",
+              "sites_evaluated": 25,
+              "sites_covering_modeled_costs": 24,
+              "percent_covering_modeled_costs": 96.0
+            }
+          ]
+        }
+      }
+    },
+    "euclidean_only": {
+      "locations": 975,
+      "locations_with_population_evidence": 975,
+      "reference_format_comparison": {
+        "both_formats_cover": 602,
+        "vending_only_covers": 267,
+        "neither_format_covers": 106
+      },
+      "formats": {
+        "vending": {
+          "sites_covering_costs_in_all_9_cases": 0,
+          "sites_covering_costs_in_no_cases": 0,
+          "sites_covering_costs_in_reference_case": 869,
+          "reference_break_even_net_sales_eur": 50477.98385026145,
+          "reference_break_even_transactions_per_operating_day": 19.756549452157124,
+          "reference_unresolved_stress_changes_cost_coverage_sites": 0,
+          "scenario_combinations": [
+            {
+              "demand": "low",
+              "cost": "lean",
+              "sites_evaluated": 975,
+              "sites_covering_modeled_costs": 4,
+              "percent_covering_modeled_costs": 0.41025641025641024
+            },
+            {
+              "demand": "low",
+              "cost": "reference",
+              "sites_evaluated": 975,
+              "sites_covering_modeled_costs": 0,
+              "percent_covering_modeled_costs": 0.0
+            },
+            {
+              "demand": "low",
+              "cost": "high",
+              "sites_evaluated": 975,
+              "sites_covering_modeled_costs": 0,
+              "percent_covering_modeled_costs": 0.0
+            },
+            {
+              "demand": "reference",
+              "cost": "lean",
+              "sites_evaluated": 975,
+              "sites_covering_modeled_costs": 974,
+              "percent_covering_modeled_costs": 99.8974358974359
+            },
+            {
+              "demand": "reference",
+              "cost": "reference",
+              "sites_evaluated": 975,
+              "sites_covering_modeled_costs": 869,
+              "percent_covering_modeled_costs": 89.12820512820512
+            },
+            {
+              "demand": "reference",
+              "cost": "high",
+              "sites_evaluated": 975,
+              "sites_covering_modeled_costs": 88,
+              "percent_covering_modeled_costs": 9.025641025641026
+            },
+            {
+              "demand": "high",
+              "cost": "lean",
+              "sites_evaluated": 975,
+              "sites_covering_modeled_costs": 975,
+              "percent_covering_modeled_costs": 100.0
+            },
+            {
+              "demand": "high",
+              "cost": "reference",
+              "sites_evaluated": 975,
+              "sites_covering_modeled_costs": 975,
+              "percent_covering_modeled_costs": 100.0
+            },
+            {
+              "demand": "high",
+              "cost": "high",
+              "sites_evaluated": 975,
+              "sites_covering_modeled_costs": 973,
+              "percent_covering_modeled_costs": 99.7948717948718
+            }
+          ]
+        },
+        "micro_store": {
+          "sites_covering_costs_in_all_9_cases": 0,
+          "sites_covering_costs_in_no_cases": 0,
+          "sites_covering_costs_in_reference_case": 602,
+          "reference_break_even_net_sales_eur": 222215.13464062146,
+          "reference_break_even_transactions_per_operating_day": 33.82269933647206,
+          "reference_unresolved_stress_changes_cost_coverage_sites": 0,
+          "scenario_combinations": [
+            {
+              "demand": "low",
+              "cost": "lean",
+              "sites_evaluated": 975,
+              "sites_covering_modeled_costs": 0,
+              "percent_covering_modeled_costs": 0.0
+            },
+            {
+              "demand": "low",
+              "cost": "reference",
+              "sites_evaluated": 975,
+              "sites_covering_modeled_costs": 0,
+              "percent_covering_modeled_costs": 0.0
+            },
+            {
+              "demand": "low",
+              "cost": "high",
+              "sites_evaluated": 975,
+              "sites_covering_modeled_costs": 0,
+              "percent_covering_modeled_costs": 0.0
+            },
+            {
+              "demand": "reference",
+              "cost": "lean",
+              "sites_evaluated": 975,
+              "sites_covering_modeled_costs": 974,
+              "percent_covering_modeled_costs": 99.8974358974359
+            },
+            {
+              "demand": "reference",
+              "cost": "reference",
+              "sites_evaluated": 975,
+              "sites_covering_modeled_costs": 602,
+              "percent_covering_modeled_costs": 61.743589743589745
+            },
+            {
+              "demand": "reference",
+              "cost": "high",
+              "sites_evaluated": 975,
+              "sites_covering_modeled_costs": 15,
+              "percent_covering_modeled_costs": 1.5384615384615385
+            },
+            {
+              "demand": "high",
+              "cost": "lean",
+              "sites_evaluated": 975,
+              "sites_covering_modeled_costs": 975,
+              "percent_covering_modeled_costs": 100.0
+            },
+            {
+              "demand": "high",
+              "cost": "reference",
+              "sites_evaluated": 975,
+              "sites_covering_modeled_costs": 975,
+              "percent_covering_modeled_costs": 100.0
+            },
+            {
+              "demand": "high",
+              "cost": "high",
+              "sites_evaluated": 975,
+              "sites_covering_modeled_costs": 971,
+              "percent_covering_modeled_costs": 99.58974358974359
+            }
+          ]
+        }
+      }
+    }
+  },
+  "limitations": [
+    "All default parameters are hypothetical modeling choices, not vendor quotes, market averages, empirical demand or calibrated probabilities.",
+    "Capture rate applies to modeled catchment residents, not actual users; no footfall data available.",
+    "Costs include illustrative fixed operations and net contribution after variable costs; no site-specific rent, logistics, taxes, permits, inventory financing or working capital modeling.",
+    "Assumes stationary annual demand and costs, zero residual value, and operating days as an input; no opening-hours feasibility check.",
+    "Transaction capacity is a hypothetical cap, not measured equipment throughput.",
+    "Only road pilot sites have modeled network access; the other sites use Euclidean screening.",
+    "Road unresolved stress case assigns every unresolved resident to the catchment only as a sensitivity experiment, not an upper bound or a forecast.",
+    "Catchments overlap, formats compete for the same residents, and site economics are evaluated independently; never sum these modeled sales or surpluses as portfolio income.",
+    "Counts of cases covering costs describe scenario sensitivity, not probabilities of commercial success.",
+    "No site approval, real-world profitability assessment or investment recommendation is made."
+  ]
+}
