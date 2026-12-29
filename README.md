@@ -1,4 +1,4 @@
-# DorfBayes — Phase 1: Grocery Retail Inventory
+# NahAtlas — Phase 1: Grocery Retail Inventory
 
 **Research project:** Bayesian spatial intelligence for rural grocery accessibility and optimal micro-store placement in Germany.
 
